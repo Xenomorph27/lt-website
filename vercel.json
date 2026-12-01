@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "functions": {
+    "api/early-access.js": { "maxDuration": 20 }
+  },
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "lambtech.in" }],
+      "destination": "https://www.lambtech.in/:path*",
+      "permanent": true
+    },
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/ca-tax.html", "destination": "/product.html", "permanent": true },
+    { "source": "/property-tds.html", "destination": "/about-contact.html", "permanent": true },
+    { "source": "/logistics.html", "destination": "/", "permanent": true },
+    { "source": "/custom-builds.html", "destination": "/product.html", "permanent": true },
+    { "source": "/managed-teams.html", "destination": "/about-contact.html", "permanent": true }
+  ]
+}

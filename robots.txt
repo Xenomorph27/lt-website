@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lambtech.in/sitemap.xml
+Sitemap: https://www.lambtech.in/sitemap.xml

@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lambtech.in/</loc></url>
-  <url><loc>https://lambtech.in/ca-tax.html</loc></url>
-  <url><loc>https://lambtech.in/property-tds.html</loc></url>
-  <url><loc>https://lambtech.in/logistics.html</loc></url>
-  <url><loc>https://lambtech.in/custom-builds.html</loc></url>
-  <url><loc>https://lambtech.in/managed-teams.html</loc></url>
-  <url><loc>https://lambtech.in/about-contact.html</loc></url>
+  <url><loc>https://www.lambtech.in/</loc></url>
+  <url><loc>https://www.lambtech.in/product.html</loc></url>
+  <url><loc>https://www.lambtech.in/security.html</loc></url>
+  <url><loc>https://www.lambtech.in/early-access.html</loc></url>
+  <url><loc>https://www.lambtech.in/about-contact.html</loc></url>
+  <url><loc>https://www.lambtech.in/privacy.html</loc></url>
 </urlset>
