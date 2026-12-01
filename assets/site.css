@@ -78,7 +78,8 @@ a, button, input, select, textarea { -webkit-tap-highlight-color: transparent; }
 .hero h1 { font-size: clamp(3.25rem, 5vw, 4.7rem); }
 .hero h1 { text-wrap: balance; }
 .hero h1 em { display: block; font-style: normal; color: var(--accent); }
-.hero .lead { margin-top: 1.55rem; }
+.hero-points { display: grid; gap: .55rem; margin: 1.55rem 0 0; padding-inline-start: 1.3em; color: var(--muted); }
+.hero-points li::marker { color: var(--accent); }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.65rem; }
 .availability { display: flex; align-items: baseline; gap: .5rem; margin-top: 1.15rem; font-size: .8rem; }
 .availability::before { content: ""; flex: 0 0 .45rem; height: .45rem; border-radius: 50%; background: #178464; transform: translateY(-.03em); }
