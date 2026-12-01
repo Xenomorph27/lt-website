@@ -2,7 +2,7 @@
 
 The site uses static HTML and a Vercel function. Run `python -m http.server 8000` from the repository and open `http://localhost:8000/` to review the pages locally. The early-access form needs the Vercel function and Google integration to deliver a real request.
 
-The meeting and inquiry links open drafts addressed to `ceo@lambtech.in` in the visitor's email app. A meeting draft prompts the visitor to suggest a time and time zone. The visitor sends the email.
+Meeting buttons lead to the request form. Form requests go to `ceo@lambtech.in` when the Google relay is configured. The direct email link remains available as a backup.
 
 ## Early-access delivery
 

@@ -15,13 +15,13 @@
   <meta property="og:image" content="https://www.lambtech.in/assets/social-banner.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="LambTech. Everything you need to run your compliance practice, in one place.">
+  <meta property="og:image:alt" content="LambTech. Run your compliance practice from one place.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@LambTechLabs">
   <meta name="twitter:title" content="Product | LambTech">
   <meta name="twitter:description" content="See how LambTech connects recurring compliance work, cross-department projects, AI lookup with sources and a practice dashboard.">
   <meta name="twitter:image" content="https://www.lambtech.in/assets/social-banner.png">
-  <meta name="twitter:image:alt" content="LambTech. Everything you need to run your compliance practice, in one place.">
+  <meta name="twitter:image:alt" content="LambTech. Run your compliance practice from one place.">
   <link rel="icon" href="assets/brand-mark.png" type="image/png">
   <link rel="stylesheet" href="assets/site.css">
   <script defer data-domain="lambtech.in" src="https://plausible.io/js/script.js"></script>
@@ -35,7 +35,7 @@
       <a class="brand" href="index.html" aria-label="LambTech home"><img src="assets/brand-mark.png" width="36" height="36" alt=""><span>LambTech</span></a>
       <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" data-menu-toggle hidden>Menu</button>
       <div class="nav-links" id="primary-nav" data-nav><a href="index.html">Home</a><a href="product.html" aria-current="page">Product</a><a href="security.html">Security</a><a href="early-access.html">Early access</a><a href="about-contact.html">About</a></div>
-      <a class="button" href="mailto:ceo@lambtech.in?subject=LambTech%20meeting%20request&amp;body=Hi%20LambTech%2C%0D%0A%0D%0AI%27d%20like%20to%20discuss%20how%20LambTech%20could%20fit%20our%20firm.%0D%0A%0D%0AMy%20preferred%20day%2C%20time%20and%20time%20zone%20are%20...%0D%0A%0D%0AThanks%2C%0D%0A" data-track="Navigation meeting">Book a meet<span aria-hidden="true"> &#8599;</span></a>
+      <a class="button" href="early-access.html#contact-form" data-track="Navigation meeting">Book a meet<span aria-hidden="true"> &#8599;</span></a>
     </nav>
   </header>
   <main id="main">
@@ -62,27 +62,35 @@
       <div class="wrap "><div class="reading"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M10 20H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8l4 4v3M7 8h5m-5 4h3m9 7 3 3"/><circle cx="16" cy="16" r="4"/></svg></span><h2>Data organization and lookup</h2><p>Organise client details and documents in one workspace so your team knows where to find them. We help you organise the records you already use during setup.</p><p>Ask a question about a client or document in plain language. Open the source to check the answer, or look at the change history to see when a detail was updated.</p></div></div>
     </section>
     <section class="section product-module" id="dashboard">
-      <div class="wrap split"><div class="reading"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11m4-4v-2m4 2v-4"/></svg></span><h2>Dashboard</h2><p>See pending work, owners, status and deadlines across every project and client.</p><p>Check what is overdue, what is coming up and what needs review. See the person responsible and the due date for each task.</p></div><figure class="dashboard">
+      <div class="wrap split"><div class="reading"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11m4-4v-2m4 2v-4"/></svg></span><h2>Dashboard</h2><p>See pending work, owners, status and deadlines across every project and client.</p><p>Check what is overdue, what is coming up and what needs review. See the person responsible and the due date for each task.</p></div><figure class="dashboard" data-dashboard>
           <figcaption class="dashboard-top"><span class="dashboard-name"><img src="assets/brand-mark.png" width="22" height="22" alt=""> Practice overview</span><span class="illustration">Illustration</span></figcaption>
           <div class="dashboard-body">
-            <div class="stats">
-              <div class="stat overdue"><span>Overdue</span><strong>3</strong></div>
-              <div class="stat upcoming"><span>Due this week</span><strong>8</strong></div>
-              <div class="stat review"><span>In review</span><strong>5</strong></div>
+            <div class="stats" aria-label="Task filters">
+              <div class="stat overdue" data-stat="overdue"><span>Overdue</span><strong>1</strong></div>
+              <div class="stat upcoming" data-stat="upcoming"><span>Due this week</span><strong>2</strong></div>
+              <div class="stat review" data-stat="review"><span>In review</span><strong>2</strong></div>
             </div>
-            <table class="tasks">
-              <caption>Upcoming work</caption>
-              <thead><tr><th scope="col">Task</th><th class="task-client" scope="col">Client</th><th scope="col">Owner</th><th scope="col">Status</th><th scope="col">Due date</th></tr></thead>
-              <tbody>
-                <tr><th scope="row">GST review<span class="task-code">DEMO-01</span></th><td class="task-client">DEMO-01</td><td>Staff A</td><td><span class="chip review">In review</span></td><td>6 Dec</td></tr>
-                <tr><th scope="row">TDS checklist<span class="task-code">DEMO-02</span></th><td class="task-client">DEMO-02</td><td>Staff B</td><td><span class="chip upcoming">Pending</span></td><td>8 Dec</td></tr>
-                <tr><th scope="row">ROC documents<span class="task-code">DEMO-03</span></th><td class="task-client">DEMO-03</td><td>Staff C</td><td><span class="chip complete">Complete</span></td><td>9 Dec</td></tr>
-              </tbody>
-            </table>
+            <div class="task-toolbar" hidden>
+              <span class="task-count" role="status" data-task-count></span>
+              <button type="button" class="reset-filter" data-task-filter="all" aria-controls="demo-tasks" aria-pressed="true">All tasks</button>
+            </div>
+            <div class="task-list" tabindex="0" role="region" aria-label="Practice tasks table">
+              <table class="tasks" id="demo-tasks">
+                <caption>Practice tasks</caption>
+                <thead><tr><th scope="col">Task</th><th class="task-client" scope="col">Client</th><th scope="col">Owner</th><th scope="col">Status</th><th scope="col">Due</th></tr></thead>
+                <tbody>
+                  <tr data-task-status="overdue"><th scope="row">PF records<span class="task-code">DEMO-04</span></th><td class="task-client">DEMO-04</td><td>Staff B</td><td><span class="chip overdue">Overdue</span></td><td>1 day late</td></tr>
+                  <tr data-task-status="review"><th scope="row">Client records<span class="task-code">DEMO-05</span></th><td class="task-client">DEMO-05</td><td>Staff C</td><td><span class="chip review">In review</span></td><td>No deadline</td></tr>
+                  <tr data-task-status="upcoming review"><th scope="row">GST review<span class="task-code">DEMO-01</span></th><td class="task-client">DEMO-01</td><td>Staff A</td><td><span class="chip review">In review</span></td><td>2 days left</td></tr>
+                  <tr data-task-status="upcoming"><th scope="row">TDS checklist<span class="task-code">DEMO-02</span></th><td class="task-client">DEMO-02</td><td>Staff B</td><td><span class="chip upcoming">Pending</span></td><td>4 days left</td></tr>
+                  <tr data-task-status="complete"><th scope="row">ROC documents<span class="task-code">DEMO-03</span></th><td class="task-client">DEMO-03</td><td>Staff C</td><td><span class="chip complete">Complete</span></td><td>Done</td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
-        </figure></div>
+          </figure></div>
     </section>
-    <section class="section closing"><div class="wrap split"><div><h2>Get LambTech tailored to your firm.</h2><p>Tell us what your team manages each month. We’ll set up your first recurring workflow with your deadlines, task owners and review steps.</p></div><a class="button" href="mailto:ceo@lambtech.in?subject=LambTech%20meeting%20request&amp;body=Hi%20LambTech%2C%0D%0A%0D%0AI%27d%20like%20to%20discuss%20how%20LambTech%20could%20fit%20our%20firm.%0D%0A%0D%0AMy%20preferred%20day%2C%20time%20and%20time%20zone%20are%20...%0D%0A%0D%0AThanks%2C%0D%0A" data-track="Product meeting">Book a meet<span aria-hidden="true"> &#8599;</span></a></div></section>
+    <section class="section closing"><div class="wrap split"><div><h2>Get LambTech tailored to your firm.</h2><p>Tell us what your team manages each month. We’ll set up your first recurring workflow with your deadlines, task owners and review steps.</p></div><a class="button" href="early-access.html#contact-form" data-track="Product meeting">Book a meet<span aria-hidden="true"> &#8599;</span></a></div></section>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">

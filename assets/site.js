@@ -91,7 +91,10 @@ document.querySelectorAll("[data-workload]").forEach((tool) => {
 });
 
 document.querySelectorAll("[data-dashboard]").forEach((dashboard) => {
-  const rows = Array.from(dashboard.querySelectorAll("[data-task-status]"));
+  const rows = Array.from(dashboard.querySelectorAll("[data-task-status]"), (row) => ({
+    row,
+    statuses: row.dataset.taskStatus.split(" "),
+  }));
   const count = dashboard.querySelector("[data-task-count]");
   const toolbar = dashboard.querySelector(".task-toolbar");
   const table = dashboard.querySelector(".tasks");
@@ -104,14 +107,15 @@ document.querySelectorAll("[data-dashboard]").forEach((dashboard) => {
     control.setAttribute("aria-controls", table.id);
     control.setAttribute("aria-pressed", "false");
     control.append(...stat.childNodes);
+    control.querySelector("strong").textContent = rows.filter(({ statuses }) => statuses.includes(stat.dataset.stat)).length;
     stat.replaceWith(control);
   });
 
   const controls = dashboard.querySelectorAll("[data-task-filter]");
   const showTasks = (filter) => {
     let shown = 0;
-    rows.forEach((row) => {
-      const matches = filter === "all" || row.dataset.taskStatus.split(" ").includes(filter);
+    rows.forEach(({ row, statuses }) => {
+      const matches = filter === "all" || statuses.includes(filter);
       row.hidden = !matches;
       if (matches) shown += 1;
     });

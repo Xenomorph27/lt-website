@@ -15,13 +15,13 @@
   <meta property="og:image" content="https://www.lambtech.in/assets/social-banner.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="LambTech. Everything you need to run your compliance practice, in one place.">
+  <meta property="og:image:alt" content="LambTech. Run your compliance practice from one place.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@LambTechLabs">
   <meta name="twitter:title" content="LambTech | One workspace for compliance firms">
   <meta name="twitter:description" content="Recurring work, projects, documents and a live dashboard in one place, with AI lookup that shows its sources. Built for CA, CS and compliance firms in India.">
   <meta name="twitter:image" content="https://www.lambtech.in/assets/social-banner.png">
-  <meta name="twitter:image:alt" content="LambTech. Everything you need to run your compliance practice, in one place.">
+  <meta name="twitter:image:alt" content="LambTech. Run your compliance practice from one place.">
   <link rel="icon" href="assets/brand-mark.png" type="image/png">
   <link rel="stylesheet" href="assets/site.css">
   <script defer data-domain="lambtech.in" src="https://plausible.io/js/script.js"></script>
@@ -35,21 +35,21 @@
       <a class="brand" href="index.html" aria-label="LambTech home"><img src="assets/brand-mark.png" width="36" height="36" alt=""><span>LambTech</span></a>
       <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" data-menu-toggle hidden>Menu</button>
       <div class="nav-links" id="primary-nav" data-nav><a href="index.html" aria-current="page">Home</a><a href="product.html">Product</a><a href="security.html">Security</a><a href="early-access.html">Early access</a><a href="about-contact.html">About</a></div>
-      <a class="button" href="mailto:ceo@lambtech.in?subject=LambTech%20meeting%20request&amp;body=Hi%20LambTech%2C%0D%0A%0D%0AI%27d%20like%20to%20discuss%20how%20LambTech%20could%20fit%20our%20firm.%0D%0A%0D%0AMy%20preferred%20day%2C%20time%20and%20time%20zone%20are%20...%0D%0A%0D%0AThanks%2C%0D%0A" data-track="Navigation meeting">Book a meet<span aria-hidden="true"> &#8599;</span></a>
+      <a class="button" href="#contact-form" data-track="Navigation meeting">Book a meet<span aria-hidden="true"> &#8599;</span></a>
     </nav>
   </header>
   <main id="main">
     <section class="hero">
       <div class="wrap hero-layout">
         <div class="hero-copy">
-          <h1>Everything you need to run your compliance practice, <em>in one place.</em></h1>
+          <h1>Run your compliance practice <em>from one place.</em></h1>
           <ul class="lead hero-points">
             <li>Organise your data and documents.</li>
             <li>Track deadlines and projects.</li>
             <li>Search your files and see where answers come from.</li>
             <li>Tailor workflows to your firm.</li>
           </ul>
-          <div class="actions"><a class="button" href="mailto:ceo@lambtech.in?subject=LambTech%20meeting%20request&amp;body=Hi%20LambTech%2C%0D%0A%0D%0AI%27d%20like%20to%20discuss%20how%20LambTech%20could%20fit%20our%20firm.%0D%0A%0D%0AMy%20preferred%20day%2C%20time%20and%20time%20zone%20are%20...%0D%0A%0D%0AThanks%2C%0D%0A" data-track="Hero meeting">Book a meet<span aria-hidden="true"> &#8599;</span></a><a class="button secondary" href="#workspace" data-track="See how it works">See how it works<span aria-hidden="true">↓</span></a></div>
+          <div class="actions"><a class="button" href="#contact-form" data-track="Hero meeting">Book a meet<span aria-hidden="true"> &#8599;</span></a><a class="button secondary" href="#workspace" data-track="See how it works">See how it works<span aria-hidden="true">↓</span></a></div>
           <p class="availability">Built with partner firms in India. Early access, limited spots.</p>
         </div>
         <div class="hero-visual" data-tabs>
@@ -62,24 +62,24 @@
           <figcaption class="dashboard-top"><span class="dashboard-name"><img src="assets/brand-mark.png" width="22" height="22" alt=""> Practice overview</span><span class="illustration">Illustration</span></figcaption>
           <div class="dashboard-body">
             <div class="stats" aria-label="Task filters">
-              <div class="stat overdue" data-stat="overdue"><span>Overdue</span><strong>2</strong></div>
-              <div class="stat upcoming" data-stat="upcoming"><span>Due this week</span><strong>3</strong></div>
+              <div class="stat overdue" data-stat="overdue"><span>Overdue</span><strong>1</strong></div>
+              <div class="stat upcoming" data-stat="upcoming"><span>Due this week</span><strong>2</strong></div>
               <div class="stat review" data-stat="review"><span>In review</span><strong>2</strong></div>
             </div>
             <div class="task-toolbar" hidden>
               <span class="task-count" role="status" data-task-count></span>
               <button type="button" class="reset-filter" data-task-filter="all" aria-controls="demo-tasks" aria-pressed="true">All tasks</button>
             </div>
-            <div class="task-list">
+            <div class="task-list" tabindex="0" role="region" aria-label="Practice tasks table">
               <table class="tasks" id="demo-tasks">
                 <caption>Practice tasks</caption>
-                <thead><tr><th scope="col">Task</th><th class="task-client" scope="col">Client</th><th scope="col">Owner</th><th scope="col">Status</th><th scope="col">Due date</th></tr></thead>
+                <thead><tr><th scope="col">Task</th><th class="task-client" scope="col">Client</th><th scope="col">Owner</th><th scope="col">Status</th><th scope="col">Due</th></tr></thead>
                 <tbody>
-                  <tr data-task-status="overdue"><th scope="row">PF records<span class="task-code">DEMO-04</span></th><td class="task-client">DEMO-04</td><td>Staff B</td><td><span class="chip overdue">Overdue</span></td><td>27 Nov</td></tr>
-                  <tr data-task-status="overdue review"><th scope="row">Client records<span class="task-code">DEMO-05</span></th><td class="task-client">DEMO-05</td><td>Staff C</td><td><span class="chip review">In review</span></td><td>30 Nov</td></tr>
-                  <tr data-task-status="upcoming review"><th scope="row">GST review<span class="task-code">DEMO-01</span></th><td class="task-client">DEMO-01</td><td>Staff A</td><td><span class="chip review">In review</span></td><td>2 Dec</td></tr>
-                  <tr data-task-status="upcoming"><th scope="row">TDS checklist<span class="task-code">DEMO-02</span></th><td class="task-client">DEMO-02</td><td>Staff B</td><td><span class="chip upcoming">Pending</span></td><td>4 Dec</td></tr>
-                  <tr data-task-status="upcoming"><th scope="row">ROC documents<span class="task-code">DEMO-03</span></th><td class="task-client">DEMO-03</td><td>Staff C</td><td><span class="chip complete">Complete</span></td><td>6 Dec</td></tr>
+                  <tr data-task-status="overdue"><th scope="row">PF records<span class="task-code">DEMO-04</span></th><td class="task-client">DEMO-04</td><td>Staff B</td><td><span class="chip overdue">Overdue</span></td><td>1 day late</td></tr>
+                  <tr data-task-status="review"><th scope="row">Client records<span class="task-code">DEMO-05</span></th><td class="task-client">DEMO-05</td><td>Staff C</td><td><span class="chip review">In review</span></td><td>No deadline</td></tr>
+                  <tr data-task-status="upcoming review"><th scope="row">GST review<span class="task-code">DEMO-01</span></th><td class="task-client">DEMO-01</td><td>Staff A</td><td><span class="chip review">In review</span></td><td>2 days left</td></tr>
+                  <tr data-task-status="upcoming"><th scope="row">TDS checklist<span class="task-code">DEMO-02</span></th><td class="task-client">DEMO-02</td><td>Staff B</td><td><span class="chip upcoming">Pending</span></td><td>4 days left</td></tr>
+                  <tr data-task-status="complete"><th scope="row">ROC documents<span class="task-code">DEMO-03</span></th><td class="task-client">DEMO-03</td><td>Staff C</td><td><span class="chip complete">Complete</span></td><td>Done</td></tr>
                 </tbody>
               </table>
             </div>
@@ -112,19 +112,19 @@
                 <div class="lookup-exchange" id="lookup-address" data-tab-panel>
                   <p class="lookup-question">What address is on file for DEMO-01?</p>
                   <div class="lookup-answer"><p>The address on file is 12 Example Road, Pune.</p>
-                    <details><summary>View example source</summary><div><strong>DEMO-01 client record</strong><p>Registered address · 12 Example Road, Pune</p><p>Updated 24 Nov by Staff A</p></div></details>
+                    <details><summary>View example source</summary><div><strong>DEMO-01 client record</strong><p>Registered address · 12 Example Road, Pune</p><p>Updated 3 days ago by Staff A</p></div></details>
                   </div>
                 </div>
                 <div class="lookup-exchange" id="lookup-owner" data-tab-panel hidden>
                   <p class="lookup-question">Who owns the GST review for DEMO-01?</p>
-                  <div class="lookup-answer"><p>Staff A owns the review. It’s due 2 Dec.</p>
-                    <details><summary>View example source</summary><div><strong>DEMO-01 GST review task</strong><p>Owner · Staff A</p><p>Due date · 2 Dec</p></div></details>
+                  <div class="lookup-answer"><p>Staff A owns the review. It&rsquo;s due in 2 days.</p>
+                    <details><summary>View example source</summary><div><strong>DEMO-01 GST review task</strong><p>Owner · Staff A</p><p>Due in 2 days</p></div></details>
                   </div>
                 </div>
                 <div class="lookup-exchange" id="lookup-change" data-tab-panel hidden>
                   <p class="lookup-question">When was the DEMO-01 address last changed?</p>
-                  <div class="lookup-answer"><p>Staff A updated the address on 24 Nov.</p>
-                    <details><summary>View example source</summary><div><strong>DEMO-01 change history</strong><p>24 Nov · Staff A updated the registered address.</p></div></details>
+                  <div class="lookup-answer"><p>Staff A updated the address 3 days ago.</p>
+                    <details><summary>View example source</summary><div><strong>DEMO-01 change history</strong><p>Staff A updated the registered address 3 days ago.</p></div></details>
                   </div>
                 </div>
                 <a class="demo-link" href="product.html#lookup">Explore data lookup <span aria-hidden="true">↗</span></a>
@@ -176,35 +176,33 @@
             <p class="workload-caption">Based on the numbers you enter.</p>
           </div>
         </div>
+        <div class="workload-next">
+          <p>That’s the recurring work we’d help you organise.</p>
+          <a class="button" href="#contact-form" data-track="Workload meeting">Book a meet<span aria-hidden="true"> &#8599;</span></a>
+        </div>
       </div>
     </section>
     <section class="section steps-section" id="how-it-starts">
       <div class="wrap">
         <div class="section-heading"><p class="kicker">How it starts</p><h2>Get LambTech tailored to your firm.</h2></div>
-        <div class="onboarding" data-tabs>
-          <div class="onboarding-tabs" data-tablist aria-label="Onboarding steps" hidden>
-            <button type="button" id="learn-tab" aria-controls="learn-step"><span aria-hidden="true">01</span> Learn your workflow</button>
-            <button type="button" id="setup-tab" aria-controls="setup-step"><span aria-hidden="true">02</span> Set up and review</button>
-            <button type="button" id="live-tab" aria-controls="live-step"><span aria-hidden="true">03</span> Go live</button>
-          </div>
-          <div class="onboarding-panels">
-            <div class="onboarding-panel" id="learn-step" data-tab-panel><h3>We learn how your firm works.</h3><p>A short call about your deadlines, forms and team.</p></div>
-            <div class="onboarding-panel" id="setup-step" data-tab-panel><h3>We organise your data and set up your recurring work.</h3><p>We help organise the client details and documents your team already uses. Then we set up your deadlines, task owners and review steps for you to check.</p></div>
-            <div class="onboarding-panel" id="live-step" data-tab-panel><h3>Your team goes live.</h3><p>We support you and keep improving it with your feedback.</p></div>
-          </div>
-        </div>
-        <a class="text-link meeting-link" href="mailto:ceo@lambtech.in?subject=LambTech%20meeting%20request&amp;body=Hi%20LambTech%2C%0D%0A%0D%0AI%27d%20like%20to%20discuss%20how%20LambTech%20could%20fit%20our%20firm.%0D%0A%0D%0AMy%20preferred%20day%2C%20time%20and%20time%20zone%20are%20...%0D%0A%0D%0AThanks%2C%0D%0A" data-track="Onboarding meeting">Book a meet<span aria-hidden="true"> &#8599;</span></a>
+        <ol class="onboarding-steps">
+          <li><h3>Learn your workflow</h3><p>We start with a short call about your deadlines, forms and team.</p></li>
+          <li><h3>Set up and review</h3><p>We organise your data and set up recurring work. You review the deadlines, task owners and review steps before your team starts.</p></li>
+          <li><h3>Go live with your team</h3><p>We help your team get started and improve the setup with your feedback.</p></li>
+        </ol>
+        <p class="tools-note">LambTech is designed to work alongside Tally, Excel and ERPNext. We’ll discuss what data you want to bring over during setup.</p>
+        <a class="text-link meeting-link" href="#contact-form" data-track="Onboarding meeting">Book a meet<span aria-hidden="true"> &#8599;</span></a>
       </div>
     </section>
     <section class="section security-band">
       <div class="wrap split">
         <div class="section-heading"><p class="kicker">Security and control</p><h2>Your data stays yours.</h2><a class="text-link" href="security.html" data-track="Explore security">Explore security<span aria-hidden="true">↗</span></a></div>
-        <div class="security-card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span><ul class="checklist"><li>Logins and roles, so people see only what they should.</li><li>An audit trail of every change: who, what and when.</li><li>Encrypted storage and backups.</li></ul></div>
+        <div class="security-card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span><div><p class="security-intro">We’re designing LambTech with these safeguards.</p><ul class="checklist"><li>Logins and role-based access.</li><li>An audit trail that shows who changed what and when.</li><li>Encrypted storage and backups.</li></ul></div></div>
       </div>
     </section>
     <section class="section partner-band">
       <div class="wrap split">
-        <div class="section-heading"><p class="kicker">Founding partners</p><h2>Help us build it.</h2><a class="button" href="mailto:ceo@lambtech.in?subject=LambTech%20meeting%20request&amp;body=Hi%20LambTech%2C%0D%0A%0D%0AI%27d%20like%20to%20discuss%20how%20LambTech%20could%20fit%20our%20firm.%0D%0A%0D%0AMy%20preferred%20day%2C%20time%20and%20time%20zone%20are%20...%0D%0A%0D%0AThanks%2C%0D%0A" data-track="Founding partners meeting">Book a meet<span aria-hidden="true"> &#8599;</span></a></div>
+        <div class="section-heading"><p class="kicker">Founding partners</p><h2>Help us build it.</h2><a class="button" href="#contact-form" data-track="Founding partners meeting">Book a meet<span aria-hidden="true"> &#8599;</span></a></div>
         <div><p>We're working with a small group of founding partner firms.</p>
         <dl class="partner-details">
           <div><dt>What you get:</dt><dd>hands-on setup, a founding rate locked for your first year, and a direct line to the people building it.</dd></div>
@@ -228,10 +226,12 @@
       <div class="wrap faq-layout">
         <div class="section-heading"><h2 id="faq-title">Questions about early access</h2></div>
         <div class="faq-list">
-          <details name="lambtech-faq" open><summary>What happens after I request a meeting?</summary><p>Send us a time that works for you. We?ll confirm a slot by email and use the call to talk through the work you want to set up first.</p></details>
-
-
-          <details name="lambtech-faq"><summary>What does being a founding partner involve?</summary><p>We help set up the workspace with your team. In return, we ask for a few short conversations and honest feedback on how the workspace fits your day.</p></details>
+          <details name="lambtech-faq" open><summary>What does being a founding partner involve?</summary><p>You get hands-on setup and a direct line to the people building LambTech. In return, we ask for honest feedback and a few short conversations about how it fits your work.</p></details>
+          <details name="lambtech-faq"><summary>Is LambTech ready now?</summary><p>We’re in early access and building with a small group of partner firms.</p></details>
+          <details name="lambtech-faq"><summary>How does it fit with Tally, Excel or ERPNext?</summary><p>Use LambTech to organise client work, track deadlines and assign tasks alongside the tools you already use. We’ll discuss what data you want to bring over during setup.</p></details>
+          <details name="lambtech-faq"><summary>Where is our data stored, and who sees it?</summary><p>Ask us about hosting and access for your firm on the early-access call. We’re designing role-based access and an audit trail so firms can control who sees what and review changes.</p></details>
+          <details name="lambtech-faq"><summary>How much does it cost?</summary><p>We discuss pricing once we understand your firm’s setup. Founding partners get their agreed rate locked for the first year.</p></details>
+          <details name="lambtech-faq"><summary>What happens after I request a meeting?</summary><p>We&rsquo;ll reply by email to arrange a time. On the call, we talk through the work you want to set up first.</p></details>
         </div>
       </div>
     </section>
@@ -239,13 +239,24 @@
       <div class="wrap contact-layout">
         <div class="section-heading">
           <p class="kicker">Contact</p><h2 id="contact-heading">Tell us how your firm works.</h2>
+          <p class="contact-note">Send us a few details and we&rsquo;ll reply by email to arrange a time.</p>
           <div class="contact-links"><a href="mailto:ceo@lambtech.in">ceo@lambtech.in</a><a href="https://x.com/LambTechLabs">X: @LambTechLabs</a></div>
         </div>
-        <div class="contact-options">
-          <p>Suggest a day and time that works for you, or email us a question.</p>
-          <div class="actions"><a class="button" href="mailto:ceo@lambtech.in?subject=LambTech%20meeting%20request&amp;body=Hi%20LambTech%2C%0D%0A%0D%0AI%27d%20like%20to%20discuss%20how%20LambTech%20could%20fit%20our%20firm.%0D%0A%0D%0AMy%20preferred%20day%2C%20time%20and%20time%20zone%20are%20...%0D%0A%0D%0AThanks%2C%0D%0A" data-track="Contact meeting">Book a meet<span aria-hidden="true"> &#8599;</span></a><a class="button secondary" href="mailto:ceo@lambtech.in?subject=LambTech%20inquiry" data-track="Email inquiry">Email an inquiry</a></div>
-          <p class="contact-note">These links open an email draft addressed to ceo@lambtech.in.</p>
-        </div>
+        <form class="contact-form" aria-labelledby="inquiry-title" action="/api/early-access" method="post" data-early-access>
+          <h3 id="inquiry-title">Request a meeting</h3>
+          <div class="form-fields">
+            <label>Name<input name="name" autocomplete="name" maxlength="100" required></label>
+            <label>Firm<input name="firm" autocomplete="organization" maxlength="140" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+            <label>Team size<select name="teamSize" required><option value="">Select team size</option><option>1</option><option>2&ndash;5</option><option>6&ndash;15</option><option>16&ndash;50</option><option>51+</option></select></label>
+            <label class="full-width">What&rsquo;s your biggest day-to-day headache?<textarea name="challenge" maxlength="2000" rows="3" required></textarea></label>
+          </div>
+          <div hidden><label>Leave this field empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="consent"><input type="checkbox" name="consent" value="yes" aria-describedby="privacy-note" required><span>I agree to be contacted about this inquiry.</span></label>
+          <p class="privacy-note" id="privacy-note">See how we use your details in our <a href="privacy.html">privacy policy</a>.</p>
+          <button class="button" type="submit">Send meeting request <span aria-hidden="true">↗</span></button>
+          <div class="form-status" role="status" data-form-status></div>
+        </form>
       </div>
     </section>
   </main>
