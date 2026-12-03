@@ -52,21 +52,72 @@
           <h1>Four parts, one place.</h1>
           <p class="lead">Organise recurring work, projects and documents in a workspace tailored to your firm.</p>
           <nav class="feature-nav" aria-label="Product features">
+            <a href="#lookup">Data and lookup</a>
             <a href="#recurring-work">Recurring work</a>
             <a href="#projects">Projects</a>
-            <a href="#lookup">File lookup</a>
             <a href="#dashboard">Dashboard</a>
           </nav>
         </div>
         <img class="product-art" src="assets/compliance-workspace.jpg" width="1200" height="800" fetchpriority="high" alt="Illustration of lavender folders, paper records and a checklist arranged on a desk.">
       </div>
     </section>
-    <section class="section product-module" id="recurring-work">
+    <section class="section product-module" id="lookup">
       <div class="wrap feature-layout">
         <div class="feature-copy">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-13 5 2 2 4-4"/></svg></span>
+          <div class="module-heading"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M10 20H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8l4 4v3M7 8h5m-5 4h3m9 7 3 3"/><circle cx="16" cy="16" r="4"/></svg></span><span class="module-status building">Building now</span></div>
+          <h2>Organise your data, then look anything up</h2>
+          <p>Your documents and client details live in one place. Ask in plain language and get the answer, with the source.</p>
+          <ul class="checklist module-checklist" role="list">
+            <li>One record per client, with its documents attached.</li>
+            <li>Every answer shows the source document.</li>
+            <li>Conflicting details are flagged, not guessed.</li>
+            <li>A full change history: who changed what, and when.</li>
+          </ul>
+        </div>
+        <div>
+          <figure class="dashboard demo-lookup">
+            <figcaption class="dashboard-top"><strong>Client lookup</strong><span class="illustration">Illustration</span></figcaption>
+            <div class="dashboard-body" data-tabs>
+              <div class="lookup-options" data-tablist aria-label="Example lookup questions" hidden>
+                <button type="button" id="lookup-address-tab" aria-controls="lookup-address">Client address</button>
+                <button type="button" id="lookup-owner-tab" aria-controls="lookup-owner">Task owner</button>
+                <button type="button" id="lookup-change-tab" aria-controls="lookup-change">Last change</button>
+              </div>
+              <div class="lookup-exchange" id="lookup-address" data-tab-panel>
+                <p class="lookup-question">What address is on file for DEMO-01?</p>
+                <div class="lookup-answer"><p>The address on file is 12 Example Road, Pune.</p>
+                  <details><summary>View example source</summary><div><strong>DEMO-01 client record</strong><p>Registered address · 12 Example Road, Pune</p><p>Updated 3 days ago by Staff A</p></div></details>
+                </div>
+              </div>
+              <div class="lookup-exchange" id="lookup-owner" data-tab-panel hidden>
+                <p class="lookup-question">Who owns the GST review for DEMO-01?</p>
+                <div class="lookup-answer"><p>Staff A owns the review. It&rsquo;s due in 2 days.</p>
+                  <details><summary>View example source</summary><div><strong>DEMO-01 GST review task</strong><p>Owner · Staff A</p><p>Due in 2 days</p></div></details>
+                </div>
+              </div>
+              <div class="lookup-exchange" id="lookup-change" data-tab-panel hidden>
+                <p class="lookup-question">When was the DEMO-01 address last changed?</p>
+                <div class="lookup-answer"><p>Staff A updated the address 3 days ago.</p>
+                  <details><summary>View example source</summary><div><strong>DEMO-01 change history</strong><p>Staff A updated the registered address 3 days ago.</p></div></details>
+                </div>
+              </div>
+            </div>
+          </figure>
+          <p class="example-caption">Example data</p>
+        </div>
+      </div>
+    </section>
+    <section class="section product-module" id="recurring-work">
+      <div class="wrap feature-layout feature-layout-reverse">
+        <div class="feature-copy">
+          <div class="module-heading"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-13 5 2 2 4-4"/></svg></span><span class="module-status">Next</span></div>
           <h2>Recurring work</h2>
-          <p>Set the schedule, owner and reminder once for recurring GST, TDS, PF/ESI and ROC work.</p>
+          <p>Set up monthly and periodic work once, like GST, TDS, PF/ESI and ROC.</p>
+          <ul class="checklist module-checklist" role="list">
+            <li>Tasks are created and assigned on schedule.</li>
+            <li>Reminders before each deadline.</li>
+            <li>A calendar of every client's due dates.</li>
+          </ul>
         </div>
         <figure class="dashboard schedule-example">
           <figcaption class="dashboard-top"><strong>Recurring schedule</strong><span class="illustration">Illustration</span></figcaption>
@@ -82,11 +133,16 @@
       </div>
     </section>
     <section class="section product-module" id="projects">
-      <div class="wrap feature-layout feature-layout-reverse">
+      <div class="wrap feature-layout">
         <div class="feature-copy">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="3" width="8" height="5" rx="1"/><path d="M12 8v5m-7 3v-3h14v3"/><rect x="2" y="16" width="6" height="5" rx="1"/><rect x="16" y="16" width="6" height="5" rx="1"/></svg></span>
+          <div class="module-heading"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="3" width="8" height="5" rx="1"/><path d="M12 8v5m-7 3v-3h14v3"/><rect x="2" y="16" width="6" height="5" rx="1"/><rect x="16" y="16" width="6" height="5" rx="1"/></svg></span><span class="module-status">Next</span></div>
           <h2>Master and custom projects</h2>
-          <p>Give each department its own tasks, then bring the work together for manager review and invoicing.</p>
+          <p>One project brings departments together.</p>
+          <ul class="checklist module-checklist" role="list">
+            <li>Each department gets its own tasks.</li>
+            <li>The manager reviews the work.</li>
+            <li>Once everything is complete, the invoice goes to the client.</li>
+          </ul>
         </div>
         <figure class="project-diagram">
           <figcaption><span class="illustration">Illustration</span> Master project</figcaption>
@@ -103,50 +159,17 @@
         </figure>
       </div>
     </section>
-    <section class="section product-module" id="lookup">
-      <div class="wrap feature-layout">
-        <div class="feature-copy">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M10 20H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8l4 4v3M7 8h5m-5 4h3m9 7 3 3"/><circle cx="16" cy="16" r="4"/></svg></span>
-          <h2>Data organisation and lookup</h2>
-          <p>Search your files, check the record behind an answer, and see when details were last updated.</p>
-        </div>
-        <figure class="dashboard demo-lookup">
-              <figcaption class="dashboard-top"><strong>Client lookup</strong><span class="illustration">Illustration</span></figcaption>
-              <div class="dashboard-body" data-tabs>
-                <div class="lookup-options" data-tablist aria-label="Example lookup questions" hidden>
-                  <button type="button" id="lookup-address-tab" aria-controls="lookup-address">Client address</button>
-                  <button type="button" id="lookup-owner-tab" aria-controls="lookup-owner">Task owner</button>
-                  <button type="button" id="lookup-change-tab" aria-controls="lookup-change">Last change</button>
-                </div>
-                <div class="lookup-exchange" id="lookup-address" data-tab-panel>
-                  <p class="lookup-question">What address is on file for DEMO-01?</p>
-                  <div class="lookup-answer"><p>The address on file is 12 Example Road, Pune.</p>
-                    <details><summary>View example source</summary><div><strong>DEMO-01 client record</strong><p>Registered address · 12 Example Road, Pune</p><p>Updated 3 days ago by Staff A</p></div></details>
-                  </div>
-                </div>
-                <div class="lookup-exchange" id="lookup-owner" data-tab-panel hidden>
-                  <p class="lookup-question">Who owns the GST review for DEMO-01?</p>
-                  <div class="lookup-answer"><p>Staff A owns the review. It&rsquo;s due in 2 days.</p>
-                    <details><summary>View example source</summary><div><strong>DEMO-01 GST review task</strong><p>Owner · Staff A</p><p>Due in 2 days</p></div></details>
-                  </div>
-                </div>
-                <div class="lookup-exchange" id="lookup-change" data-tab-panel hidden>
-                  <p class="lookup-question">When was the DEMO-01 address last changed?</p>
-                  <div class="lookup-answer"><p>Staff A updated the address 3 days ago.</p>
-                    <details><summary>View example source</summary><div><strong>DEMO-01 change history</strong><p>Staff A updated the registered address 3 days ago.</p></div></details>
-                  </div>
-                </div>
-
-              </div>
-            </figure>
-      </div>
-    </section>
     <section class="section product-module" id="dashboard">
       <div class="wrap feature-layout feature-layout-reverse">
         <div class="feature-copy">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11m4-4v-2m4 2v-4"/></svg></span>
+          <div class="module-heading"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11m4-4v-2m4 2v-4"/></svg></span><span class="module-status">Next</span></div>
           <h2>Dashboard</h2>
-          <p>Check what&rsquo;s overdue, who owns it, and what needs review across your clients and projects.</p>
+          <p>See pending work, owners, status and deadlines across every project and client.</p>
+          <ul class="checklist module-checklist" role="list">
+            <li>Overdue, due this week and in review at a glance.</li>
+            <li>Filter by client, owner or department.</li>
+            <li>Know who is working on what, without asking.</li>
+          </ul>
         </div>
         <figure class="dashboard" data-dashboard>
           <figcaption class="dashboard-top"><span class="dashboard-name"><img src="assets/brand-mark.png" width="22" height="22" alt=""> Practice overview</span><span class="illustration">Illustration</span></figcaption>
