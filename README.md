@@ -1,8 +1,25 @@
 # LambTech website
 
-The site uses static HTML and a Vercel function. Run `python -m http.server 8000` from the repository and open `http://localhost:8000/` to review the pages locally. The early-access form needs the Vercel function and Google integration to deliver a real request.
+The site uses static HTML and a Vercel function. Run `python -m http.server 8000` from the repository and open `http://localhost:8000/` to review the pages locally. The early-access form needs the Vercel function and at least one of its two destinations to deliver a real request.
 
-Meeting buttons lead to the request form. Form requests go to `ceo@lambtech.in` when the Google relay is configured. The direct email link remains available as a backup.
+Meeting buttons lead to the request form. Each request goes to two places, each switched on by its own Vercel variables:
+
+- **The LambTech Desk** (the CRM): the request appears under **Enquiries** at lambtechdb.vercel.app, where it is confirmed into a lead.
+- **The Google relay**: a row in the Sheet and an email to `ceo@lambtech.in`.
+
+The visitor sees the thank-you message when at least one of them accepted the request. The direct email link remains available as a backup.
+
+## Saving requests in the LambTech Desk
+
+Add three variables to the Vercel project (Production and Preview), then redeploy:
+
+| Name | Value |
+|---|---|
+| `SUPABASE_URL` | `https://yxhnejjquxiretpxxxvm.supabase.co` |
+| `SUPABASE_PUBLISHABLE_KEY` | the Desk's publishable key (public by design; it can only call `submit_enquiry`) |
+| `ENQUIRY_INTAKE_SECRET` | the intake secret made with the Desk's `scripts/new-intake-secret.ps1`; only its hash is stored in the database |
+
+Tests for the form function: `node --test tests/early-access.test.js` (no network; `tests/` is not deployed).
 
 ## Early-access delivery
 
